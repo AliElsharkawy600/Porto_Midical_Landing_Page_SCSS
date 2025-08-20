@@ -1,0 +1,52 @@
+.doctors {
+  padding-top: 50px;
+  padding-left: 20px;
+  width: 100%;
+  transition: all $transition_duration ease-in-out;
+
+  &__container {
+    display: flex;
+  }
+
+  p {
+    font-size: 18px;
+    text-transform: capitalize;
+  }
+
+  &__card {
+    margin-left: 30px;
+    img {
+      width: 100%;
+    }
+
+    &__name {
+      margin-top: 20px;
+    }
+
+    &__data {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 20px;
+
+      h3 {
+        font-size: 20px;
+      }
+    }
+
+    &__icon {
+      font-size: 30px;
+      color: $dark-color;
+    }
+
+    &:hover {
+      background-color: $secondary-color;
+      cursor: pointer;
+      i,
+      p,
+      h3 {
+        color: $light-color;
+      }
+    }
+  }
+}

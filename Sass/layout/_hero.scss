@@ -1,0 +1,35 @@
+.hero {
+  background-image: url("https://www.portotheme.com/wordpress/porto/medical/wp-content/uploads/sites/67/2024/02/medical-slide-1.jpg");
+  height: 80vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  margin-top: $header-height;
+
+  &__text {
+    color: $light-color;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding-left: 4rem;
+  }
+
+  h2{
+    @include font-upper-family(uppercase,$main-font);
+    font-size: 3rem;
+  }
+
+  &__bold-p{
+    @include font-upper-family(uppercase,$main-font);
+    font-size: 1.1rem;
+  }
+
+  &__location-p{
+    @include font-upper-family(lowercase,$main-font);
+    font-size: 1.2rem;
+    line-height: 2.3;
+text-decoration: underline; 
+text-underline-offset: 10px;   ;
+  }
+}

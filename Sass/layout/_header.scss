@@ -1,0 +1,32 @@
+.header {
+  position: fixed;
+  top: 0px;
+  z-index: 1;
+  width: 100%;
+  background-color: $light-color;
+
+  div {
+    height: $header-height;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__img img{
+    width: 50%;
+margin-left: 50px;
+  }
+
+  &__nav {
+    ul {
+      list-style: none;
+      display: flex;
+      justify-content: space-around;
+    }
+    li {
+      a {
+        font-size: 12px;
+      }
+    }
+  }
+}

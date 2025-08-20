@@ -1,0 +1,17 @@
+.insurance {
+  padding-top: 50px;
+  padding-left: 20px;
+//   height: 100vh;
+  
+  &__table{
+    display: flex;
+    justify-content: center;
+    margin: 50px;
+
+    &__item{
+        padding:30px;
+        border: 1px solid #000;
+    }
+  }
+
+}

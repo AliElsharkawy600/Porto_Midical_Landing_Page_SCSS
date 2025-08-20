@@ -1,0 +1,14 @@
+.about-us {
+  display: flex;
+  margin: 80px 40px 0 40px;
+  transition: all $transition_duration ease-in-out;
+
+  
+  &__aboutcontent {
+    text-transform: capitalize;
+
+    p {
+      margin: 30px 0 50px 0;
+    }
+  }
+}

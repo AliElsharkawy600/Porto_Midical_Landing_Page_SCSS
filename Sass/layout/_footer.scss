@@ -1,0 +1,29 @@
+.footer {
+  background-color: $dark-color;
+  color: $light-color;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 50px;
+  line-height: 25px;
+
+  h4 {
+    font-size: 20px;
+    padding: 20px 0;
+  }
+
+  &__grid {
+    &__data {
+      color: $gray-color;
+
+      span{
+        color: $light-color;
+      }
+
+      i{
+        color: $light-color;
+        font-size: 30px;        
+      }
+      
+    }
+  }
+}

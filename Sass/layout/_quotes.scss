@@ -1,0 +1,60 @@
+.quotes {
+  background-color: $secondary-color;
+  color: $light-color;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+
+  &__cicle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid $light-color;
+    margin: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    font-size: 25px;
+  }
+
+  &__contant {
+    width: 50%;
+
+    &__first {
+      position: relative;
+      left: -40px;
+      font-size: 25px;
+    }
+
+    &__data {
+      text-align: center;
+    }
+
+    &__last {
+      position: relative;
+      display: flex;
+      justify-content: flex-end;
+      right: -40px;
+      font-size: 25px;
+    }
+  }
+
+  &__auther {
+    font-size: 30px;
+    padding: 20px 0;
+    position: relative;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 50%; 
+      transform: translateX(-50%);
+      width: 50px; 
+      height: 2px;
+      background-color: $light-color;
+    }
+  }
+}

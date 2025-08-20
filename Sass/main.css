@@ -1,0 +1,338 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+.header {
+  position: fixed;
+  top: 0px;
+  z-index: 1;
+  width: 100%;
+  background-color: white;
+}
+.header div {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header__img img {
+  width: 50%;
+  margin-left: 50px;
+}
+.header__nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+}
+.header__nav li a {
+  font-size: 12px;
+}
+
+.hero {
+  background-image: url("https://www.portotheme.com/wordpress/porto/medical/wp-content/uploads/sites/67/2024/02/medical-slide-1.jpg");
+  height: 80vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  margin-top: 100px;
+}
+.hero__text {
+  color: white;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  padding-left: 4rem;
+}
+.hero h2 {
+  text-transform: uppercase;
+  font-family: sans-serif;
+  font-size: 3rem;
+}
+.hero__bold-p {
+  text-transform: uppercase;
+  font-family: sans-serif;
+  font-size: 1.1rem;
+}
+.hero__location-p {
+  text-transform: lowercase;
+  font-family: sans-serif;
+  font-size: 1.2rem;
+  line-height: 2.3;
+  text-decoration: underline;
+  text-underline-offset: 10px;
+}
+
+.about-us {
+  display: flex;
+  margin: 80px 40px 0 40px;
+  transition: all 0.5s ease-in-out;
+}
+.about-us__aboutcontent {
+  text-transform: capitalize;
+}
+.about-us__aboutcontent p {
+  margin: 30px 0 50px 0;
+}
+
+.department {
+  margin-top: 90px;
+  overflow: hidden;
+  background-color: #eee;
+  padding: 40px;
+  transition: all 0.5s ease-in-out;
+}
+.department__iconRow {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+.department__iconRow .card-icon {
+  width: 30%;
+}
+.department__btn {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.doctors {
+  padding-top: 50px;
+  padding-left: 20px;
+  width: 100%;
+  transition: all 0.5s ease-in-out;
+}
+.doctors__container {
+  display: flex;
+}
+.doctors p {
+  font-size: 18px;
+  text-transform: capitalize;
+}
+.doctors__card {
+  margin-left: 30px;
+}
+.doctors__card img {
+  width: 100%;
+}
+.doctors__card__name {
+  margin-top: 20px;
+}
+.doctors__card__data {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+.doctors__card__data h3 {
+  font-size: 20px;
+}
+.doctors__card__icon {
+  font-size: 30px;
+  color: #1d2127;
+}
+.doctors__card:hover {
+  background-color: #2d529f;
+  cursor: pointer;
+}
+.doctors__card:hover i,
+.doctors__card:hover p,
+.doctors__card:hover h3 {
+  color: white;
+}
+
+.resources {
+  margin-top: 20px;
+  padding-top: 30px;
+  padding-left: 50px;
+  width: 100%;
+  background-color: #eee;
+}
+.resources__container {
+  display: flex;
+}
+.resources__btn {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  padding: 30px 0;
+}
+.resources__card {
+  width: 35%;
+  margin-top: 30px;
+  margin-right: 20px;
+  background-color: white;
+}
+.resources__card h3 {
+  padding: 15px 15px;
+}
+.resources__card h3:hover {
+  color: #008fe2;
+}
+.resources__card p {
+  font-size: 15px;
+  padding-bottom: 30px;
+  padding: 15px;
+}
+.resources__card:hover {
+  box-shadow: 3px 3px 50px rgba(0, 0, 0, 0.1764705882);
+}
+.resources__card img {
+  width: 100%;
+}
+
+.insurance {
+  padding-top: 50px;
+  padding-left: 20px;
+}
+.insurance__table {
+  display: flex;
+  justify-content: center;
+  margin: 50px;
+}
+.insurance__table__item {
+  padding: 30px;
+  border: 1px solid #000;
+}
+
+.quotes {
+  background-color: #2d529f;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+.quotes__cicle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid white;
+  margin: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  font-size: 25px;
+}
+.quotes__contant {
+  width: 50%;
+}
+.quotes__contant__first {
+  position: relative;
+  left: -40px;
+  font-size: 25px;
+}
+.quotes__contant__data {
+  text-align: center;
+}
+.quotes__contant__last {
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  right: -40px;
+  font-size: 25px;
+}
+.quotes__auther {
+  font-size: 30px;
+  padding: 20px 0;
+  position: relative;
+}
+.quotes__auther::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 2px;
+  background-color: white;
+}
+
+.footer {
+  background-color: #1d2127;
+  color: white;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 50px;
+  line-height: 25px;
+}
+.footer h4 {
+  font-size: 20px;
+  padding: 20px 0;
+}
+.footer__grid__data {
+  color: #6c757d;
+}
+.footer__grid__data span {
+  color: white;
+}
+.footer__grid__data i {
+  color: white;
+  font-size: 30px;
+}
+
+.btn {
+  text-decoration: none;
+  text-transform: uppercase;
+  padding: 10px;
+  font-weight: 700;
+  background-color: transparent;
+  font-size: 12px;
+  font-family: sans-serif;
+  cursor: pointer;
+}
+.btn--dark {
+  border: 2px solid #1d2127;
+  color: #1d2127;
+}
+.btn--dark:hover {
+  background-color: #1d2127;
+  color: white;
+}
+.btn--primary {
+  color: #008fe2;
+}
+.btn--primary:hover {
+  background-color: #008fe2;
+  color: white;
+}
+.btn--secondary {
+  background-color: #2d529f;
+  color: white;
+}
+.btn--wide {
+  padding: 10px 50px;
+}
+
+.section-title {
+  font-family: sans-serif;
+}
+.section-title__header {
+  font-weight: 600;
+  text-transform: capitalize;
+  color: #1d2127;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+.section-title p {
+  color: #6c757d;
+}
+
+.card-icon {
+  display: flex;
+}
+.card-icon__img {
+  margin-right: 20px;
+}
+.card-icon__text h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #008fe2;
+  text-transform: capitalize;
+}
+.card-icon p {
+  color: #6c757d;
+}/*# sourceMappingURL=main.css.map */
